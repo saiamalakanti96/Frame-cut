@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Atelier",
+  "description": "Architectural homewares, sculptural lighting, ceramic vessels, and tactile objects crafted in small batches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
